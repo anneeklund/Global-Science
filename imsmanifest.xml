@@ -1,0 +1,115 @@
+<?xml version="1.0" ?>
+<manifest identifier="yc2Kr7X2EI-5n0yHPmTIpL3idl8qim6mLnLS4N9Y" version="1"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>metadata.xml</adlcp:location> 
+  </metadata>
+  <organizations default="articulate_rise">
+      <organization identifier="articulate_rise">
+      <title>Where Does Matter Go? Exploring Biochemical Cycling</title>
+      <item identifier="i1" identifierref="r1" isvisible="true">
+        <title>Where Does Matter Go? Exploring Biochemical Cycling</title>
+        <adlcp:datafromlms>eyJjcHYiOiJMbkxTNE45WSIsInJsZCI6ZmFsc2V9</adlcp:datafromlms>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="r1" type="webcontent" adlcp:scormtype="sco" href="scormdriver/indexAPI.html">
+      <!-- SCORMDRIVER STUFF -->
+      <file href="scormdriver/indexAPI.html" />
+      <file href="scormdriver/preloadIntegrity.js" />
+      <file href="scormdriver/driverOptions.js" />
+      <file href="scormdriver/AICCComm.html" />
+      <file href="scormdriver/auto-scripts/AutoBookmark.js" />
+      <file href="scormdriver/auto-scripts/AutoCompleteSCO.js" />
+      <file href="scormdriver/auto-scripts/CourseExit.js" />
+      <file href="scormdriver/blank.html" />
+      <file href="scormdriver/goodbye.html" />
+      <file href="scormdriver/scormdriver.js" />
+      <file href="scormdriver/browsersniff.js" />
+
+      <!-- RUNTIME COMMON STUFF -->
+      <file href="scormcontent/index.html" />
+
+      
+        <file href="scormcontent/lib/fonts/icomoon.ttf"/>
+        <file href="scormcontent/lib/fonts/icomoon.woff"/>
+
+        <file href="scormcontent/lib/icomoon.css"/>
+        <file href="scormcontent/lib/player-0.0.11.min.js"/>
+        <file href="scormcontent/lib/lzwcompress.js"/>
+      
+
+      <!-- FRONTEND BUNDLE ASSETS -->
+      <file href="scormcontent/lib/rise/d885c228.js" />
+<file href="scormcontent/lib/rise/56803e6d.css" />
+<file href="scormcontent/lib/rise/2b31fbb6.js" />
+<file href="scormcontent/lib/rise/f87dedac.css" />
+<file href="scormcontent/lib/rise/5419bebf.js" />
+<file href="scormcontent/lib/rise/b0c74692.js" />
+<file href="scormcontent/lib/rise/8c0b49f4.js" />
+<file href="scormcontent/lib/rise/d0fbbd1b.js" />
+<file href="scormcontent/lib/rise/db85f2af.js" />
+<file href="scormcontent/lib/rise/cddf90b2.js" />
+<file href="scormcontent/lib/rise/cc545515.js" />
+<file href="scormcontent/lib/rise/df30b989.js" />
+<file href="scormcontent/lib/rise/30563ed1.js" />
+<file href="scormcontent/lib/rise/466ab4a9.js" />
+<file href="scormcontent/lib/rise/0bcec83e.js" />
+<file href="scormcontent/lib/rise/7e615df9.js" />
+<file href="scormcontent/lib/rise/3d69be23.js" />
+<file href="scormcontent/lib/rise/7c2963ab.js" />
+<file href="scormcontent/lib/learn_dist/entry.js" />
+<file href="scormcontent/lib/learn_dist/5515a099.js" />
+<file href="scormcontent/lib/learn_dist/e06aa5e6.css" />
+<file href="scormcontent/lib/learn_dist/7acdcaff.js" />
+<file href="scormcontent/lib/mondrian/entry.js" />
+<file href="scormcontent/lib/mondrian/ad3a3b3a.js" />
+<file href="scormcontent/lib/mondrian/1cc03b52.js" />
+<file href="scormcontent/lib/mondrian/788b4ac2.js" />
+<file href="scormcontent/lib/mondrian/09e37aee.js" />
+<file href="scormcontent/lib/mondrian/196251cf.js" />
+<file href="scormcontent/lib/sandbox/sandbox.html" />
+<file href="scormcontent/lib/sandbox/c77685df.js" />
+<file href="scormcontent/lib/sandbox/4adfab46.css" />
+
+
+      <!-- RUNTIME CONTENT STUFF -->
+      <file href="scormcontent/lib/fonts/Lato2-Regular.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Light.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Italic.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Bold.woff" />
+<file href="scormcontent/lib/fonts/Lato2-Black.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Black.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Italic.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Bold.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Regular.woff" />
+<file href="scormcontent/lib/fonts/Merriweather-Light.woff" />
+<file href="scormcontent/assets/small.png" />
+<file href="scormcontent/assets/jDz5N8t1BCAjB9Yr.jpg" />
+<file href="scormcontent/assets/stock-image.jpg" />
+<file href="scormcontent/assets/SdT_qi/mountains.jpg" />
+<file href="scormcontent/assets/Rlcnza/stock-image.jpg" />
+<file href="scormcontent/assets/map-balloon.jpg" />
+<file href="scormcontent/assets/The%20carbon%20cycle%20article.pdf" />
+<file href="scormcontent/assets/9TegSB/stock-image.jpg" />
+<file href="scormcontent/assets/JYQb5m/stock-image.jpg" />
+<file href="scormcontent/assets/df3676e0-6094-4cdc-9d3c-40f799725e38.mp3" />
+<file href="scormcontent/assets/OT2aAi/stock-image.jpg" />
+<file href="scormcontent/assets/b359712a-40f4-421f-8338-28408b29523d.mp3" />
+<file href="scormcontent/assets/Qpdo4b/stock-image.jpg" />
+<file href="scormcontent/assets/03960762-77ea-4202-9fcf-26f3abf9ebfc.mp3" />
+<file href="scormcontent/assets/jwOIUZ/stock-image.jpg" />
+<file href="scormcontent/assets/e9c52962-1fda-4817-8bc1-0d0a8d4f3fe4.mp3" />
+<file href="scormcontent/assets/KDM7xl/stock-image.jpg" />
+<file href="scormcontent/assets/jK5SGv/stock-image.jpg" />
+
+    </resource>
+  </resources>
+</manifest>
